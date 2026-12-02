@@ -65,7 +65,7 @@ The remaining work should close feature gaps, add test coverage, verify security
 | Curriculum course addition | P0 | Catalogue courses can be added once per student |
 | Custom course creation | P0 | Title and code create a persistent course |
 | Course detail and navigation | P0 | Resources appear only for the selected course |
-| Course edit/delete | P1 | Changes persist; deletion follows a confirmed retention policy |
+| Course edit/delete | P1 | Course changes persist; deletion is blocked while resources remain attached |
 | Mobile and desktop navigation | P0 | Core screens remain usable across target layouts |
 
 ### Week 3 — Resource management
@@ -247,7 +247,7 @@ The MVP is ready for pilot release when:
 Before or during Sprint 1, confirm:
 
 - Storage quota per student
-- Course/resource deletion and retention policy
+- Whether course deletion should remain blocked until resources are removed, or support moving resources
 - Whether basic reporting/removal procedures belong in the pilot
 - Minimum supported browser/device matrix
 - Pilot participant count and recruitment method

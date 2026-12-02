@@ -54,6 +54,7 @@ flowchart LR
 4. Supabase Auth establishes the session and the auth trigger creates a matching profile.
 5. Sign-out uses `DELETE /api/v1/auth`.
 6. Email confirmation and password recovery return through `/auth/callback`, which exchanges the callback code for a session.
+7. Authenticated profile-name updates use `PATCH /api/v1/auth` and update the caller's own profile row.
 
 ### Course flow
 
@@ -168,7 +169,7 @@ The database separates external-link resources and uploaded files:
 
 | Area | Routes | Purpose |
 |---|---|---|
-| Authentication | `/api/v1/auth`, `/auth/callback` | Session, registration, sign-in, sign-out, password recovery |
+| Authentication | `/api/v1/auth`, `/auth/callback` | Session, registration, sign-in, sign-out, password recovery, profile updates |
 | Courses | `/api/v1/courses`, `/api/v1/courses/:id` | Catalogue and personal-course operations |
 | Resources | `/api/v1/resources`, `/api/v1/resources/:id` | Create, list, update, save, and delete resources |
 | File upload | `/api/v1/resources/upload`, `/api/v1/resources/upload/complete` | Prepare direct upload and persist metadata |
